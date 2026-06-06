@@ -1,4 +1,5 @@
 import { JSX, lazy, LazyExoticComponent } from "react";
+import { ShoppingPage } from "../02-component-patterns/pages/ShoppingPage";
 
 type JSXComponent = () => JSX.Element;
 
@@ -46,5 +47,11 @@ export const routes: Route[] = [
     path: "lazy3",
     Component: Lazy3,
     name: "Lazy-3",
+  },
+  {
+    to: "/",
+    path: "/",
+    Component: ShoppingPage,
+    name: "Shopping",
   },
 ];
