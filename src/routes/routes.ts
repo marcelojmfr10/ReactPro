@@ -3,6 +3,7 @@ import { ShoppingPage } from "../02-component-patterns/pages/ShoppingPage";
 import { RegisterPage } from "../03-forms/pages/RegisterPage";
 import { FormikBasicPage } from "../03-forms/pages/FormikBasicPage";
 import { FormikYupPage } from "../03-forms/pages/FormikYupPage";
+import { FormikComponents } from "../03-forms/pages/FormikComponents";
 
 type JSXComponent = () => JSX.Element;
 
@@ -50,6 +51,12 @@ export const routes: Route[] = [
     path: "formik-yup",
     Component: FormikYupPage,
     name: "Formik Yup",
+  },
+  {
+    to: "/formik-components",
+    path: "formik-components",
+    Component: FormikComponents,
+    name: "Formik Components",
   },
   {
     to: "/lazy1",
