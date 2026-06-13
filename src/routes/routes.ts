@@ -7,6 +7,7 @@ import {
   FormikYupPage,
   RegisterPage,
   RegisterFormikPage,
+  DynamicForm,
 } from "../03-forms/pages";
 
 type JSXComponent = () => JSX.Element;
@@ -73,6 +74,12 @@ export const routes: Route[] = [
     path: "register-formik",
     Component: RegisterFormikPage,
     name: "Register Formik",
+  },
+  {
+    to: "/dynamic-form",
+    path: "dynamic-form",
+    Component: DynamicForm,
+    name: "Dynamic Form",
   },
   {
     to: "/lazy1",
