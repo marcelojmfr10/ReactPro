@@ -1,26 +1,44 @@
-# React Adv
+# react-adv
 
-React 19 + Vite 8 + React Router 7 + TypeScript + Vitest 4
+React avanzado: lazy loading, patrones de componentes y formularios (Formik/Yup).
+
+## Stack
+
+- React 19.2.5
+- Vite 8.0.8
+- TypeScript 6.0.2
+- React Router 7.14.0
+- Yup 1.7.1
+- Vitest 4.1.4
+- Formik 2.4.9
+
+## Arquitectura
+
+- `routes.ts` es la fuente de rutas y menú.
+
+### Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `src/01-lazyload/` | Páginas lazy |
+| `src/02-component-patterns/` | Compound components |
+| `src/03-forms/` | Formik, Yup, formularios dinámicos desde JSON |
+| `src/routes/` | Definición y navegación |
+
+## Puesta en marcha
+
+```bash
+pnpm install
+pnpm run dev
+```
 
 ## Scripts
 
-### `npm run dev`
-
-Levanta la app en modo desarrollo.
-Abre [http://localhost:5173](http://localhost:5173) en el navegador.
-
-### `npm run build`
-
-Compila TypeScript y genera el bundle de producción en la carpeta `dist/`.
-
-### `npm run preview`
-
-Sirve el build de producción localmente para revisarlo antes de desplegar.
-
-### `npm test`
-
-Lanza Vitest en modo watch interactivo.
-
-### `npm run coverage`
-
-Ejecuta los tests una vez y genera reporte de cobertura.
+| Comando | Ejecuta |
+|---|---|
+| `pnpm run dev` | `vite` |
+| `pnpm run build` | `tsc -b && vite build` |
+| `pnpm run preview` | `vite preview` |
+| `pnpm test` | `vitest` |
+| `pnpm run test:ui` | `vitest --ui` |
+| `pnpm run coverage` | `vitest run --coverage` |
